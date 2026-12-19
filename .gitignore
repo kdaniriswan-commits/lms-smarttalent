@@ -1,0 +1,8 @@
+# Data asli jangan pernah di-commit (UU PDP)
+data-asli/
+*.real.csv
+*-asli.csv
+*.xlsx
+.env
+*.sql
+*.sql.gz

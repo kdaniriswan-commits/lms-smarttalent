@@ -1,0 +1,4 @@
+username,password,firstname,lastname,email,auth,idnumber,institution,department,city,country,lang,timezone,cohort1,profile_field_anak_username
+contoh.ortu01,,Orang Tua,Contoh Satu,contoh.ortu01@example.com,manual,OT-2627-0001,Homeschooling Smart Talent,Orang Tua,Bandung,ID,id,Asia/Jakarta,st-2627-orangtua,contoh.siswa01
+contoh.ortu02,,Orang Tua,Contoh Dua,contoh.ortu02@example.com,manual,OT-2627-0002,Homeschooling Smart Talent,Orang Tua,Bandung,ID,id,Asia/Jakarta,st-2627-orangtua,contoh.siswa02
+contoh.ortu03,,Orang Tua,Contoh Tiga,contoh.ortu03@example.com,manual,OT-2627-0003,LKP KDEC,Orang Tua,Bandung,ID,id,Asia/Jakarta,kdec-2627-orangtua,contoh.siswa03
