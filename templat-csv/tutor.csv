@@ -1,0 +1,4 @@
+username,password,firstname,lastname,email,auth,idnumber,institution,department,city,country,lang,timezone,cohort1,course1,role1,course2,role2
+contoh.tutor01,,Tutor,Contoh Satu,contoh.tutor01@example.com,manual,TU-2627-0001,Homeschooling Smart Talent,Tutor Paket B,Bandung,ID,id,Asia/Jakarta,st-2627-tutor,ST-PKTB-K7-2627,editingteacher,,
+contoh.tutor02,,Tutor,Contoh Dua,contoh.tutor02@example.com,manual,TU-2627-0002,Homeschooling Smart Talent,Tutor Paket C,Bandung,ID,id,Asia/Jakarta,st-2627-tutor,ST-PKTC-K10-2627,editingteacher,ST-PKTB-K7-2627,teacher
+contoh.tutor03,,Tutor,Contoh Tiga,contoh.tutor03@example.com,manual,TU-2627-0003,LKP KDEC,Tutor Bimbel,Bandung,ID,id,Asia/Jakarta,kdec-2627-tutor,KD-BIMBEL-MTK-SMP-2627,editingteacher,,

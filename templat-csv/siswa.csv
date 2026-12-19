@@ -1,0 +1,4 @@
+username,password,firstname,lastname,email,auth,idnumber,institution,department,city,country,lang,timezone,cohort1,course1,role1,group1,course2,role2,group2
+contoh.siswa01,,Siswa,Contoh Satu,contoh.siswa01@example.com,manual,ST-2627-0001,Homeschooling Smart Talent,Paket B,Bandung,ID,id,Asia/Jakarta,st-2627-paketb,ST-PKTB-K7-2627,student,Online Mandiri,,,
+contoh.siswa02,,Siswa,Contoh Dua,contoh.siswa02@example.com,manual,ST-2627-0002,Homeschooling Smart Talent,Paket C,Bandung,ID,id,Asia/Jakarta,st-2627-paketc,ST-PKTC-K10-2627,student,Komunitas,ST-PKTC-K10-2627,student,Online Privat
+contoh.siswa03,,Siswa,Contoh Tiga,contoh.siswa03@example.com,manual,KD-2627-0001,LKP KDEC,Bimbel SMP,Bandung,ID,id,Asia/Jakarta,kdec-2627-bimbel,KD-BIMBEL-MTK-SMP-2627,student,Tutorial Rumah,,,
